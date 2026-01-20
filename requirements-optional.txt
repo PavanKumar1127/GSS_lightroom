@@ -1,0 +1,6 @@
+# Optional dependencies for performance optimization
+# Install these separately if you want better memory efficiency
+# Note: xformers may fail to install on some systems - this is OK, the app works without it
+
+# For better memory efficiency (optional)
+xformers==0.0.22.post7
